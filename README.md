@@ -4,6 +4,8 @@ This project was generated using [Angular CLI](https://github.com/angular/angula
 
 ## Development server
 
+## Se ha instalado zone.js para este proyecto: npm install zone.js
+
 To start a local development server, run:
 
 ```bash

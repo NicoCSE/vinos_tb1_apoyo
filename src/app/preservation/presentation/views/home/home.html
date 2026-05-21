@@ -1,0 +1,25 @@
+<div class="home-container">
+
+  <h1>Home</h1>
+  <p class="subtitle">Engineered Products for Wine Cellars.</p>
+
+  <section class="cellars-section">
+    <h2>My Wine Cellars</h2>
+
+    <mat-grid-list cols="2" rowHeight="2:1" gutterSize="16px">
+
+      @for (cellarItem of cellars(); track cellarItem.id) {
+        <mat-grid-tile>
+
+          <app-cellar-summary
+            [cellar]="cellarItem"
+            style="width: 100%; height: 100%;">
+          </app-cellar-summary>
+
+        </mat-grid-tile>
+      }
+
+    </mat-grid-list>
+  </section>
+
+</div>

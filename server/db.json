@@ -1,0 +1,60 @@
+{
+  "cellars": [
+    {
+      "id": "1",
+      "name": "Underground Vault",
+      "wineType": "reds",
+      "capacity": 500
+    },
+    {
+      "id": "2",
+      "name": "Kitchen Cooler",
+      "wineType": "whites",
+      "capacity": 50
+    },
+    {
+      "id": "3",
+      "name": "Tasting Room Rack",
+      "wineType": "sparkling",
+      "capacity": 120
+    },
+    {
+      "id": "4",
+      "name": "Rose Display",
+      "wineType": "rose",
+      "capacity": 80
+    },
+    {
+      "id": "5",
+      "name": "Dessert Shelf",
+      "wineType": "dessert",
+      "capacity": 40
+    },
+    {
+      "id": "6",
+      "name": "Port Bar",
+      "wineType": "port",
+      "capacity": 60
+    }
+  ],
+  "preservation-items": [
+    {
+      "id": "pi-8689",
+      "cellarId": "2",
+      "wineType": "whites",
+      "wineId": 2,
+      "wineName": "Montrachet Grand Cru 2014",
+      "quantity": 4,
+      "registeredAt": "2026-05-21T03:46:13.796Z"
+    },
+    {
+      "id": "pi-6832",
+      "cellarId": "3",
+      "wineType": "sparkling",
+      "wineId": 677,
+      "wineName": "Demi-Sec Champagne 2006",
+      "quantity": 54,
+      "registeredAt": "2026-05-21T03:49:00.410Z"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+.home-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+h1 {
+  margin-bottom: 5px;
+  font-size: 2.5rem;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.cellars-section h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  color: #3f51b5;
+}

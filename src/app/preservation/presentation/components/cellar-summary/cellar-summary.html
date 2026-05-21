@@ -1,0 +1,28 @@
+<mat-card class="cellar-card" appearance="outlined">
+
+  <mat-card-header>
+    <mat-card-title>{{ cellar().name }}</mat-card-title>
+    <mat-card-subtitle>Type: {{ cellar().wineType }}</mat-card-subtitle>
+  </mat-card-header>
+
+  <mat-card-content class="cellar-content">
+    @if (items().length === 0) {
+      <p>Empty</p>
+    }
+    @else {
+      <ul style="padding-left: 20px; margin-top: 10px;">
+        @for (wine of items(); track wine.id) {
+          <li>{{ wine.wineName }} ({{ wine.quantity }} bottles)</li>
+        }
+      </ul>
+    }
+  </mat-card-content>
+
+  <mat-card-footer class="cellar-footer">
+    <div class="footer-stats">
+      <span><strong>Total Bottles:</strong> {{ totalBottles() }}</span>
+      <span><strong>Available Capacity:</strong> {{ availableCapacity() }}</span>
+    </div>
+  </mat-card-footer>
+
+</mat-card>
